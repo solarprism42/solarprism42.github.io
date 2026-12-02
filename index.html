@@ -1,0 +1,1297 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>八海影院_在线高清视频平台_八海影院原创精品内容社区</title>
+<meta name="description" content="八海影院官方网站，深耕在线视频领域的高品质内容平台，汇聚原创短片、深度纪实与创作者社区，提供高清正版观影体验与企业级内容服务。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1b2a'/%3E%3Cpath d='M20 18h24v6H20zM20 30h24v6H20zM20 42h14v6H20z' fill='%2338e8c8'/%3E%3Ccircle cx='46' cy='45' r='7' fill='%23ff6b57'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0d1b2a;
+  --ink-2:#152a3d;
+  --paper:#f4f7fa;
+  --card:#ffffff;
+  --muted:#5d7183;
+  --line:#dde6ee;
+  --accent:#0f7f74;
+  --accent-2:#38e8c8;
+  --hot:#ff6b57;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(13,27,42,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.7;
+  font-size:16px;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+h1,h2,h3,h4{margin:0;line-height:1.35;}
+p{margin:0 0 .9em;}
+ul{margin:0;padding:0;list-style:none;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+
+/* ===== sticky header group ===== */
+.sticky-top{position:sticky;top:0;z-index:60;}
+.notice-bar{
+  background:linear-gradient(90deg,#0d1b2a,#123b4a 55%,#0f7f74);
+  color:#d8f6f1;
+  font-size:13px;
+  padding:7px 0;
+  border-bottom:1px solid rgba(56,232,200,.28);
+}
+.notice-bar .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+.notice-bar .tag{
+  background:var(--accent-2);color:#06231f;font-weight:700;
+  padding:1px 9px;border-radius:999px;font-size:12px;letter-spacing:.5px;flex:none;
+}
+.notice-bar track{display:contents;}
+.notice-bar .nd{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.notice-bar .nd b{color:#fff;}
+.notice-bar .more{margin-left:auto;color:var(--accent-2);font-weight:600;white-space:nowrap;}
+
+header.site-head{
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 12px rgba(13,27,42,.05);
+}
+.head-inner{display:flex;align-items:center;gap:22px;padding:12px 0;}
+.logo{display:flex;align-items:center;gap:10px;flex:none;}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,#0d1b2a,#0f7f74);
+  display:grid;place-items:center;
+}
+.logo-mark span{
+  width:0;height:0;border-left:13px solid var(--accent-2);
+  border-top:8px solid transparent;border-bottom:8px solid transparent;
+  margin-left:3px;
+}
+.logo-txt{display:flex;flex-direction:column;line-height:1.15;}
+.logo-txt b{font-size:19px;letter-spacing:1px;}
+.logo-txt small{font-size:11px;color:var(--muted);letter-spacing:2px;}
+nav.main-nav{margin-left:8px;}
+nav.main-nav ul{display:flex;gap:4px;flex-wrap:wrap;}
+nav.main-nav a{
+  display:inline-block;padding:7px 12px;border-radius:9px;font-size:14.5px;color:#31465a;font-weight:500;
+  transition:background .18s,color .18s;
+}
+nav.main-nav a:hover{background:#e6f5f2;color:var(--accent);}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:12px;}
+.search{
+  display:flex;align-items:center;gap:6px;background:#eef4f8;border:1px solid var(--line);
+  border-radius:999px;padding:5px 6px 5px 14px;transition:box-shadow .2s,border-color .2s;
+}
+.search:focus-within{border-color:var(--accent-2);box-shadow:0 0 0 3px rgba(56,232,200,.22);}
+.search input{
+  border:0;background:transparent;outline:none;font-size:14px;width:150px;color:var(--ink);
+}
+.search button{
+  border:0;background:var(--ink);color:#fff;border-radius:999px;padding:5px 13px;font-size:13px;
+}
+.btn{
+  border:0;border-radius:10px;padding:9px 16px;font-size:14px;font-weight:600;transition:transform .16s,box-shadow .16s,background .16s;
+}
+.btn:hover{transform:translateY(-1px);}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 16px rgba(15,127,116,.28);}
+.btn-primary:hover{background:#0b6b62;}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line);}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);}
+.nav-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;width:40px;height:38px;font-size:18px;line-height:1;}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:#fff;}
+.mobile-nav.open{display:block;}
+.mobile-nav ul{padding:8px 0 14px;display:grid;gap:2px;}
+.mobile-nav a{display:block;padding:10px 4px;font-size:15px;color:#31465a;border-radius:8px;}
+.mobile-nav a:hover{background:#eef7f5;color:var(--accent);}
+
+/* ===== anchors offset for sticky ===== */
+section[id],div[id].anchor{scroll-margin-top:118px;}
+
+/* ===== hero ===== */
+.hero{padding:44px 0 26px;}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr);gap:44px;align-items:center;}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--accent);
+  background:#e2f5f1;border:1px solid #bfe9e2;border-radius:999px;padding:4px 13px;letter-spacing:.6px;
+}
+.hero-kicker i{width:7px;height:7px;border-radius:50%;background:var(--hot);display:inline-block;}
+h1{font-size:clamp(30px,4.4vw,50px);letter-spacing:-.5px;margin:16px 0 14px;}
+h1 em{font-style:normal;color:var(--accent);position:relative;}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:9px;background:rgba(56,232,200,.35);border-radius:3px;z-index:-1;}
+.hero-lead{font-size:16.5px;color:#3c5567;max-width:520px;}
+.hero-intro{font-size:14.6px;color:var(--muted);max-width:540px;border-left:3px solid var(--accent-2);padding-left:14px;margin:14px 0 20px;}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px;max-width:520px;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:13px;padding:12px 14px;box-shadow:var(--shadow);}
+.stat b{display:block;font-size:23px;color:var(--ink);letter-spacing:-.5px;}
+.stat b span{font-size:13px;color:var(--accent);margin-left:2px;font-weight:600;}
+.stat small{color:var(--muted);font-size:12.5px;}
+.hero-visual{position:relative;}
+.hero-visual .frame{
+  border-radius:22px;overflow:hidden;border:1px solid #c9dbe4;box-shadow:0 26px 60px rgba(13,27,42,.18);
+  background:#0d1b2a;aspect-ratio:16/11;
+}
+.hero-visual .frame img{width:100%;height:100%;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:10px 15px;box-shadow:0 14px 30px rgba(13,27,42,.16);display:flex;gap:10px;align-items:center;max-width:270px;
+}
+.hero-badge .dot{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--hot),#ffb37a);display:grid;place-items:center;color:#fff;font-size:15px;flex:none;}
+.hero-badge p{margin:0;font-size:12.5px;line-height:1.45;color:#33495c;}
+
+/* ===== generic section ===== */
+.sec{padding:46px 0;}
+.sec-head{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:24px;}
+.sec-head h2{font-size:clamp(22px,2.8vw,30px);}
+.sec-head p{color:var(--muted);font-size:14.5px;margin:0;max-width:600px;}
+.sec-head .bar{flex:1;height:1px;background:var(--line);min-width:30px;}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:2.5px;color:var(--accent);text-transform:uppercase;display:block;margin-bottom:6px;}
+
+/* focus feature */
+.focus-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:22px;}
+.focus-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;}
+.focus-main .cover{aspect-ratio:16/9;overflow:hidden;position:relative;}
+.focus-main .cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.focus-main:hover .cover img{transform:scale(1.04);}
+.play-tag{position:absolute;left:14px;top:14px;background:rgba(13,27,42,.78);color:#fff;font-size:12px;padding:3px 10px;border-radius:999px;backdrop-filter:blur(4px);}
+.focus-main .body{padding:20px 22px 22px;}
+.tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;}
+.tag{font-size:12px;background:#e9f6f3;color:var(--accent);border:1px solid #c9e9e3;padding:2px 9px;border-radius:999px;}
+.focus-main h3{font-size:21px;margin-bottom:8px;}
+.focus-main p{color:var(--muted);font-size:14.4px;margin:0;}
+.meta-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:14px;font-size:13px;color:var(--muted);}
+.meta-row .who{display:flex;align-items:center;gap:7px;}
+.avatar{
+  width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff;flex:none;
+}
+.focus-side{display:grid;gap:14px;}
+.side-item{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px 16px;display:flex;gap:13px;align-items:flex-start;
+  transition:border-color .18s,transform .18s,box-shadow .18s;
+}
+.side-item:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:var(--shadow);}
+.side-item .idx{font-size:19px;font-weight:800;color:var(--accent-2);flex:none;line-height:1.2;-webkit-text-stroke:1px var(--accent);color:transparent;}
+.side-item h4{font-size:15px;margin-bottom:4px;}
+.side-item p{margin:0;font-size:13px;color:var(--muted);}
+.side-item .mini{font-size:12px;color:#8a9cab;margin-top:5px;}
+
+/* video list */
+.video-list{display:grid;gap:14px;}
+.vitem{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-items:start;
+  transition:border-color .18s,box-shadow .18s,transform .18s;
+}
+.vitem:hover{border-color:#bfe9e2;box-shadow:var(--shadow);transform:translateY(-2px);}
+.vitem .vtop{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.vitem h3{font-size:17px;}
+.vitem .desc{color:var(--muted);font-size:14px;margin:6px 0 8px;}
+.vitem .vmeta{display:flex;gap:16px;flex-wrap:wrap;font-size:12.6px;color:#7c8fa0;}
+.vitem .acts{display:flex;gap:8px;flex-wrap:wrap;justify-self:end;grid-row:1 / span 3;align-self:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:12.6px;color:#3c5567;
+  display:inline-flex;align-items:center;gap:5px;transition:all .16s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent);}
+.chip.on{background:#e2f5f1;border-color:var(--accent-2);color:var(--accent);font-weight:600;}
+.chip.like.on{background:#ffece8;border-color:#ffc3b8;color:#d63f27;}
+.chip.fav.on{background:#fff5e0;border-color:#f5d79a;color:#a3701b;}
+
+/* topics / columns */
+.cols-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+.topic{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;}
+.topic:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(13,27,42,.13);}
+.topic .cover{aspect-ratio:16/10;overflow:hidden;}
+.topic .cover img{width:100%;height:100%;object-fit:cover;}
+.topic .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.topic h3{font-size:17.5px;}
+.topic p{font-size:13.6px;color:var(--muted);margin:0;}
+.status{font-size:12px;color:var(--accent);font-weight:600;display:inline-flex;align-items:center;gap:6px;}
+.status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent-2);}
+.topic ul{margin-top:4px;display:grid;gap:6px;}
+.topic ul li{font-size:13.2px;color:#3c5567;padding-left:15px;position:relative;}
+.topic ul li::before{content:"›";position:absolute;left:2px;color:var(--accent);font-weight:700;}
+
+/* story / deep解析 */
+.deep-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;align-items:start;}
+.deep-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);}
+.deep-card h3{font-size:18px;margin:18px 0 8px;display:flex;align-items:center;gap:9px;}
+.deep-card h3:first-child{margin-top:0;}
+.deep-card h3 i{width:6px;height:18px;border-radius:3px;background:var(--accent);display:inline-block;flex:none;}
+.deep-card p{font-size:14.6px;color:#40586a;}
+.deep-photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);margin-bottom:16px;aspect-ratio:4/3;}
+.deep-photo img{width:100%;height:100%;object-fit:cover;}
+.deep-side{display:grid;gap:16px;}
+.mini-note{background:linear-gradient(160deg,#0d1b2a,#123b4a);color:#cfe7ee;border-radius:var(--radius);padding:22px 24px;}
+.mini-note h3{color:#fff;font-size:17px;margin-bottom:8px;}
+.mini-note p{font-size:13.6px;color:#a9c6d3;margin:0 0 12px;}
+.mini-note ul{display:grid;gap:8px;}
+.mini-note li{font-size:13.4px;color:#d6ecf2;padding-left:18px;position:relative;}
+.mini-note li::before{content:"◆";position:absolute;left:0;font-size:9px;color:var(--accent-2);top:5px;}
+
+/* authors */
+.authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+.author{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;gap:14px;
+  transition:box-shadow .2s,border-color .2s;
+}
+.author:hover{border-color:var(--accent-2);box-shadow:var(--shadow);}
+.author .ava{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;font-size:19px;font-weight:800;color:#fff;flex:none;}
+.author h3{font-size:16.5px;display:flex;align-items:center;gap:8px;}
+.author .field{font-size:12.4px;color:var(--accent);font-weight:600;margin:2px 0 5px;}
+.author p{font-size:13.3px;color:var(--muted);margin:0;}
+.author .nums{display:flex;gap:14px;margin-top:8px;font-size:12px;color:#7c8fa0;}
+.author .nums b{color:var(--ink);font-size:12.6px;}
+.link-soft{font-size:12.6px;color:var(--accent);font-weight:600;border-bottom:1px dashed #a7d8d1;background:none;border-top:0;border-left:0;border-right:0;padding:0;}
+
+/* comments */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;}
+.comment .chead{display:flex;align-items:center;gap:9px;margin-bottom:7px;}
+.comment .chead b{font-size:13.8px;}
+.comment .chead small{font-size:11.8px;color:#93a5b3;margin-left:auto;}
+.comment p{font-size:13.7px;color:#3f5668;margin:0;}
+.comment .stars{color:#f0a020;font-size:12.5px;letter-spacing:1px;}
+.rating-sum{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-bottom:18px;}
+.rating-sum .big{font-size:40px;font-weight:800;line-height:1;letter-spacing:-1px;}
+.rating-sum .big span{font-size:14px;color:var(--muted);font-weight:500;}
+.rating-bars{flex:1;min-width:200px;display:grid;gap:6px;}
+.rating-bars .row{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted);}
+.rating-bars .track{flex:1;height:7px;border-radius:99px;background:#eef3f7;overflow:hidden;}
+.rating-bars .fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2));border-radius:99px;}
+
+/* faq */
+.faq{display:grid;gap:10px;max-width:900px;}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 18px;transition:border-color .18s;}
+details[open]{border-color:var(--accent-2);}
+summary{cursor:pointer;padding:15px 0;font-size:15px;font-weight:600;list-style:none;display:flex;align-items:center;gap:10px;}
+summary::-webkit-details-marker{display:none;}
+summary::before{content:"＋";color:var(--accent);font-weight:700;flex:none;}
+details[open] summary::before{content:"－";}
+details p{font-size:14px;color:var(--muted);margin:0 0 14px;padding-left:24px;}
+
+/* news & partners */
+.news-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:22px;}
+.news-list{display:grid;gap:12px;}
+.news-item{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px 16px;align-items:flex-start;}
+.news-item time{font-size:12px;color:var(--accent);font-weight:700;flex:none;background:#e2f5f1;border-radius:7px;padding:3px 8px;white-space:nowrap;}
+.news-item h3{font-size:15px;margin-bottom:3px;}
+.news-item p{margin:0;font-size:13.2px;color:var(--muted);}
+.partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start;}
+.partner{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;align-items:center;gap:10px;font-size:13.6px;font-weight:600;color:#33495c;}
+.partner .pm{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;color:#fff;font-size:13px;flex:none;}
+
+/* contact / submit */
+.cta-band{background:linear-gradient(120deg,#0d1b2a,#123b4a 60%,#0f7f74);color:#fff;border-radius:22px;padding:34px 36px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center;}
+.cta-band h2{font-size:24px;margin-bottom:6px;}
+.cta-band p{color:#b8d3dd;font-size:14px;margin:0;max-width:620px;}
+.cta-acts{display:flex;gap:10px;flex-wrap:wrap;}
+.btn-light{background:#fff;color:var(--ink);}
+.btn-outline{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4);}
+
+/* footer */
+footer.site-foot{background:#0b1720;color:#9db3c0;padding:42px 0 22px;margin-top:20px;font-size:13.4px;}
+.foot-grid{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:28px;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.09);}
+.foot-brand .logo-txt b{color:#fff;}
+.foot-brand .logo-txt small{color:#7e97a6;}
+.foot-brand p{margin-top:12px;max-width:330px;color:#90a7b4;font-size:13px;}
+.foot-col h4{color:#e6f0f4;font-size:14px;margin-bottom:12px;}
+.foot-col ul{display:grid;gap:8px;}
+.foot-col a{color:#93a9b7;}
+.foot-col a:hover{color:var(--accent-2);}
+.foot-bottom{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:18px;font-size:12.4px;color:#7d95a4;}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:38px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#0d1b2a;color:#e6f7f3;border:1px solid rgba(56,232,200,.35);border-radius:999px;
+  padding:9px 20px;font-size:13.5px;box-shadow:0 12px 30px rgba(0,0,0,.3);transition:all .28s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal-mask{position:fixed;inset:0;background:rgba(7,17,26,.55);backdrop-filter:blur(3px);display:none;place-items:center;z-index:180;padding:20px;}
+.modal-mask.open{display:grid;}
+.modal{background:#fff;border-radius:18px;width:min(540px,94vw);max-height:86vh;overflow:auto;padding:26px 26px 24px;box-shadow:0 30px 70px rgba(0,0,0,.35);}
+.modal h3{font-size:19px;margin-bottom:6px;}
+.modal .msub{font-size:13px;color:var(--muted);margin-bottom:16px;}
+.modal label{display:block;font-size:13px;font-weight:600;margin-bottom:5px;color:#33495c;}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:14px;font-family:inherit;
+  background:#f8fbfc;outline:none;margin-bottom:13px;
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--accent-2);background:#fff;}
+.modal .macts{display:flex;gap:10px;justify-content:flex-end;margin-top:4px;}
+
+/* back to top */
+#toTop{
+  position:fixed;right:22px;bottom:24px;width:44px;height:44px;border-radius:50%;border:0;
+  background:var(--ink);color:#fff;font-size:16px;box-shadow:0 10px 24px rgba(13,27,42,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--accent);}
+
+/* search feedback */
+.search-hint{
+  font-size:13px;color:var(--accent);background:#e2f5f1;border:1px solid #bfe9e2;border-radius:10px;
+  padding:9px 14px;margin:0 0 16px;display:none;
+}
+.search-hint.show{display:block;}
+.hidden-by-search{display:none !important;}
+
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:28px;}
+  .focus-grid{grid-template-columns:1fr;}
+  .cols-3{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .deep-wrap{grid-template-columns:1fr;}
+  .news-grid{grid-template-columns:1fr;}
+  nav.main-nav{display:none;}
+  .nav-toggle{display:block;}
+  .search input{width:110px;}
+  .vitem{grid-template-columns:1fr;}
+  .vitem .acts{grid-row:auto;justify-self:start;}
+  .cta-band{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media (max-width:640px){
+  .cols-3{grid-template-columns:1fr;}
+  .authors{grid-template-columns:1fr;}
+  .comments{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .head-inner{gap:10px;}
+  .search{display:none;}
+  .hero{padding-top:28px;}
+  .partners{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .sec{padding:34px 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice-bar">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <span class="nd"><b>「八海·冬至影像季」</b>正式开启征片，12月18日截止报名</span>
+      <span class="nd">· 创作者后台新增「上传分镜预检」功能</span>
+      <a class="more" href="#news">查看全部动态 →</a>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="logo" href="#top">
+        <span class="logo-mark"><span></span></span>
+        <span class="logo-txt"><b>八海影院</b><small>BAHAI CINEMA</small></span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#videos">热门视频</a></li>
+          <li><a href="#topics">品牌企划</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#comments">口碑评价</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">帮助</a></li>
+        </ul>
+      </nav>
+      <div class="head-tools">
+        <div class="search" role="search">
+          <input id="searchInput" type="search" placeholder="搜索视频、专题或创作者" aria-label="站内搜索">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <button class="btn btn-primary" id="openSubmit1" type="button">投稿</button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-label="展开菜单">☰</button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <div class="wrap">
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#videos">热门视频</a></li>
+          <li><a href="#topics">品牌企划</a></li>
+          <li><a href="#story">品牌故事与关键词解析</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#comments">用户口碑</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-kicker"><i></i>八海影院 · 官方网站</span>
+          <h1>八海影院，让每一部<em>原创影像</em>被认真看见</h1>
+          <p class="hero-lead">一个以高清正版内容为底座、以创作者社区为血脉的视频品牌官网。这里是八海影院企业级内容生态的对外窗口。</p>
+          <p class="hero-intro">作为深耕在线视频领域的专业平台，八海影院持续运营多元题材的原创内容，服务观众、创作者与品牌方，把真实的影像力量沉淀为可被信赖的社区资产，陪伴每一位影像爱好者成长。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#videos">观看热门视频</a>
+            <a class="btn btn-ghost" href="#authors">认识创作者</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>12,800<span>+</span></b><small>上线原创视频</small></div>
+            <div class="stat"><b>3.6<span>亿</span></b><small>累计高清播放</small></div>
+            <div class="stat"><b>460<span>位</span></b><small>签约创作者</small></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="frame">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%230d1b2a'/%3E%3Cstop offset='.55' stop-color='%23123b4a'/%3E%3Cstop offset='1' stop-color='%230f7f74'/%3E%3C/linearGradient%3E%3ClinearGradient id='sea' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%2338e8c8' stop-opacity='.85'/%3E%3Cstop offset='1' stop-color='%230a5f68'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23sky)'/%3E%3Ccircle cx='590' cy='150' r='62' fill='%23ffd9a0' opacity='.9'/%3E%3Ccircle cx='590' cy='150' r='96' fill='%23ffd9a0' opacity='.14'/%3E%3Cpath d='M0 330 Q120 300 240 330 T480 330 T720 322 T800 330 L800 550 L0 550Z' fill='url(%23sea)' opacity='.9'/%3E%3Cpath d='M0 400 Q150 370 300 402 T600 400 T800 396 L800 550 L0 550Z' fill='%230a4a58' opacity='.85'/%3E%3Cpath d='M0 470 Q180 448 360 472 T720 468 T800 470 L800 550 L0 550Z' fill='%23082933'/%3E%3Cg stroke='%23bfeee7' stroke-opacity='.35' stroke-width='2'%3E%3Cline x1='80' y1='384' x2='200' y2='384'/%3E%3Cline x1='260' y1='352' x2='360' y2='352'/%3E%3Cline x1='470' y1='398' x2='600' y2='398'/%3E%3Cline x1='620' y1='360' x2='720' y2='360'/%3E%3C/g%3E%3Cg%3E%3Crect x='150' y='250' width='150' height='96' rx='8' fill='%23f4f7fa' opacity='.92'/%3E%3Crect x='150' y='250' width='150' height='22' rx='8' fill='%23ff6b57'/%3E%3Ccircle cx='186' cy='288' r='14' fill='%230f7f74'/%3E%3Crect x='210' y='278' width='72' height='7' rx='3.5' fill='%230d1b2a' opacity='.55'/%3E%3Crect x='210' y='294' width='52' height='7' rx='3.5' fill='%230d1b2a' opacity='.35'/%3E%3Crect x='170' y='314' width='110' height='7' rx='3.5' fill='%230d1b2a' opacity='.25'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='.75'%3E%3Ccircle cx='700' cy='80' r='2'/%3E%3Ccircle cx='650' cy='120' r='1.6'/%3E%3Ccircle cx='740' cy='140' r='1.6'/%3E%3Ccircle cx='500' cy='70' r='1.8'/%3E%3Ccircle cx='430' cy='110' r='1.4'/%3E%3C/g%3E%3C/svg%3E" alt="八海影院品牌主视觉：夜色海面上漂浮的放映窗口与原创影像场景" width="800" height="550">
+          </div>
+          <div class="hero-badge">
+            <span class="dot">▶</span>
+            <p><b>本周编辑精选</b><br>《潮汐之间》第 3 集已上线，4K 高清首发</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 焦点内容 ===== -->
+  <section class="sec" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Focus</span>
+          <h2>八海影院本周焦点内容</h2>
+          <p>由八海影院编辑部与企业内容团队共同遴选，聚焦精品内容与原创企划的首发现场。</p>
+        </div>
+        <span class="bar"></span>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-main">
+          <div class="cover">
+            <span class="play-tag">▶ 焦点首映</span>
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 405'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230f7f74'/%3E%3Cstop offset='1' stop-color='%230d1b2a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='720' height='405' fill='url(%23g1)'/%3E%3Cpath d='M0 300 L180 220 L320 290 L480 190 L720 270 L720 405 L0 405Z' fill='%23082933' opacity='.8'/%3E%3Cg opacity='.9'%3E%3Crect x='70' y='70' width='230' height='150' rx='10' fill='%23f4f7fa'/%3E%3Crect x='70' y='70' width='230' height='30' rx='10' fill='%23ff6b57'/%3E%3Ccircle cx='112' cy='118' r='18' fill='%230f7f74'/%3E%3Crect x='142' y='104' width='120' height='9' rx='4' fill='%230d1b2a' opacity='.6'/%3E%3Crect x='142' y='124' width='80' height='9' rx='4' fill='%230d1b2a' opacity='.35'/%3E%3Crect x='92' y='158' width='180' height='8' rx='4' fill='%230d1b2a' opacity='.22'/%3E%3Crect x='92' y='176' width='140' height='8' rx='4' fill='%230d1b2a' opacity='.18'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='540' cy='110' r='52' fill='%23ffd9a0' opacity='.85'/%3E%3Ccircle cx='540' cy='110' r='80' fill='%23ffd9a0' opacity='.12'/%3E%3C/g%3E%3Cg stroke='%2338e8c8' stroke-width='3' stroke-opacity='.7' fill='none'%3E%3Cpath d='M470 330 q60 -34 120 0'/%3E%3Cpath d='M440 356 q90 -44 180 0'/%3E%3C/g%3E%3C/svg%3E" alt="焦点首映《潮汐之间》海边日落与放映窗口场景插图" width="720" height="405">
+          </div>
+          <div class="body">
+            <div class="tagrow">
+              <span class="tag">原创剧集</span><span class="tag">城市探索</span><span class="tag">4K 高清</span>
+            </div>
+            <h3>《潮汐之间》：沿着海岸线寻找普通人的十年</h3>
+            <p>八海影院年度原创企划第三集上线。摄制组跟随三位海边居民记录潮起潮落，用纪实镜头还原一座小城与海共生的日常。本集新增水下拾音与无人机长镜，画面质感全面升级。</p>
+            <div class="meta-row">
+              <span class="who"><span class="avatar" style="background:#0f7f74">林</span>林岸影像</span>
+              <span>播放 128.6 万</span>
+              <span>点赞 4.2 万</span>
+              <span>收藏 1.8 万</span>
+            </div>
+            <div class="meta-row" style="margin-top:10px">
+              <button class="chip like" type="button" data-like>♡ 点赞 <span>4.2万</span></button>
+              <button class="chip fav" type="button" data-fav>☆ 收藏</button>
+              <button class="chip" type="button" data-share>↗ 分享</button>
+              <button class="chip" type="button" data-comment>💬 评论</button>
+            </div>
+          </div>
+        </article>
+        <div class="focus-side">
+          <article class="side-item">
+            <span class="idx">01</span>
+            <div>
+              <h4>街角面馆：一碗汤的二十年</h4>
+              <p>小成本单元的意外爆款，用固定机位拍出市井的温度。</p>
+              <div class="mini">林岸影像 · 播放 86.3 万 · 治愈影像</div>
+            </div>
+          </article>
+          <article class="side-item">
+            <span class="idx">02</span>
+            <div>
+              <h4>凌晨四点的水产市场</h4>
+              <p>城市探索系列新作，声画同步记录批发市场的第一小时。</p>
+              <div class="mini">海风工作室 · 播放 61.7 万 · 城市探索</div>
+            </div>
+          </article>
+          <article class="side-item">
+            <span class="idx">03</span>
+            <div>
+              <h4>从脚本到成片：一支短片的 48 小时</h4>
+              <p>创作幕后全流程拆解，附完整分镜表和剪辑时间线。</p>
+              <div class="mini">阿棠TANG · 播放 44.9 万 · 教程干货</div>
+            </div>
+          </article>
+          <article class="side-item">
+            <span class="idx">04</span>
+            <div>
+              <h4>老戏台的最后一场演出</h4>
+              <p>在地文化题材，八海影院正版修复版重映，支持 1080P。</p>
+              <div class="mini">南屿纪录片组 · 播放 39.2 万 · 在地文化</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 热门视频 ===== -->
+  <section class="sec" id="videos" style="background:#eef3f7;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Videos</span>
+          <h2>热门视频：八海影院社区正在播放</h2>
+          <p>每一期视频都经过内容团队的品质抽检，支持高清播放与正版授权观看。</p>
+        </div>
+        <span class="bar"></span>
+      </div>
+      <p class="search-hint" id="searchHint"></p>
+      <div class="video-list" id="videoList">
+
+        <article class="vitem" data-search="潮汐之间 海岸线 纪实 林岸影像">
+          <div class="vtop">
+            <h3>《潮汐之间》第四集：灯塔下的守夜人</h3>
+            <span class="tag">人物访谈</span>
+          </div>
+          <p class="desc">守塔人老许在岛上待了三十一年。这一集，我们带着录音设备住进灯塔，记录他一天中重复了上万次的巡检路线。八海影院独家跟拍，正片 26 分钟。</p>
+          <div class="vmeta"><span>林岸影像</span><span>播放 96.4万</span><span>点赞 3.1万</span><span>收藏 1.2万</span></div>
+          <div class="acts">
+            <button class="chip like" type="button" data-like>♡ 点赞 <span>3.1万</span></button>
+            <button class="chip fav" type="button" data-fav>☆ 收藏</button>
+            <button class="chip" type="button" data-share>↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="vitem" data-search="街角面馆 市井 治愈 美食">
+          <div class="vtop">
+            <h3>街角面馆·第二季：凌晨开工的和面师傅</h3>
+            <span class="tag">美食烹饪</span>
+          </div>
+          <p class="desc">凌晨三点半，面馆后厨已经亮灯。师傅说，面团是有脾气的，冬天要多醒二十分钟。这集把镜头交给双手，几乎没有旁白。</p>
+          <div class="vmeta"><span>面馆阿岚</span><span>播放 72.8万</span><span>点赞 2.6万</span><span>收藏 9,430</span></div>
+          <div class="acts">
+            <button class="chip like" type="button" data-like>♡ 点赞 <span>2.6万</span></button>
+            <button class="chip fav" type="button" data-fav>☆ 收藏</button>
+            <button class="chip" type="button" data-share>↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="vitem" data-search="短片制作 教程 分镜 剪辑 阿棠">
+          <div class="vtop">
+            <h3>短片制作全攻略：如何在 48 小时内完成一支正片</h3>
+            <span class="tag">教程干货</span>
+          </div>
+          <p class="desc">从剧本拆解、分镜排期到现场收音与粗剪节奏，阿棠把自己参赛的完整工作流公开。文末附可下载的拍摄清单模板。</p>
+          <div class="vmeta"><span>阿棠TANG</span><span>播放 58.2万</span><span>点赞 2.1万</span><span>收藏 1.6万</span></div>
+          <div class="acts">
+            <button class="chip like" type="button" data-like>♡ 点赞 <span>2.1万</span></button>
+            <button class="chip fav" type="button" data-fav>☆ 收藏</button>
+            <button class="chip" type="button" data-share>↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="vitem" data-search="水产市场 城市探索 凌晨 海风">
+          <div class="vtop">
+            <h3>凌晨四点的水产市场，是城市的另一种清晨</h3>
+            <span class="tag">城市探索</span>
+          </div>
+          <p class="desc">我们跟拍了一整条交易链：卸货、验货、竞价、分装。没有解说，只有潮湿的地面、拖动的水箱和此起彼伏的报价声。</p>
+          <div class="vmeta"><span>海风工作室</span><span>播放 51.6万</span><span>点赞 1.8万</span><span>收藏 7,120</span></div>
+          <div class="acts">
+            <button class="chip like" type="button" data-like>♡ 点赞 <span>1.8万</span></button>
+            <button class="chip fav" type="button" data-fav>☆ 收藏</button>
+            <button class="chip" type="button" data-share>↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="vitem" data-search="老戏台 在地文化 修复 纪录片">
+          <div class="vtop">
+            <h3>老戏台的最后一场演出（正版修复版）</h3>
+            <span class="tag">在地文化</span>
+          </div>
+          <p class="desc">八海影院联合地方文化馆完成胶片修复，把 1998 年的一场乡戏重新带回屏幕。修复前后对比画面在视频中段呈现。</p>
+          <div class="vmeta"><span>南屿纪录片组</span><span>播放 43.9万</span><span>点赞 1.5万</span><span>收藏 8,860</span></div>
+          <div class="acts">
+            <button class="chip like" type="button" data-like>♡ 点赞 <span>1.5万</span></button>
+            <button class="chip fav" type="button" data-fav>☆ 收藏</button>
+            <button class="chip" type="button" data-share>↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="vitem" data-search="海边 治愈 短片 慢生活">
+          <div class="vtop">
+            <h3>一个人的海边慢生活：煮一壶茶，等一次落日</h3>
+            <span class="tag">治愈影像</span>
+          </div>
+          <p class="desc">没有任务清单，也没有攻略。只是把帐篷扎在礁石后面，用两个小时看光怎么一点点退到海面以下。</p>
+          <div class="vmeta"><span>盐井Slow</span><span>播放 38.5万</span><span>点赞 1.4万</span><span>收藏 1.1万</span></div>
+          <div class="acts">
+            <button class="chip like" type="button" data-like>♡ 点赞 <span>1.4万</span></button>
+            <button class="chip fav" type="button" data-fav>☆ 收藏</button>
+            <button class="chip" type="button" data-share>↗ 分享</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 专题企划 ===== -->
+  <section class="sec" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Projects</span>
+          <h2>品牌企划：八海影院的长期内容项目</h2>
+          <p>以专题为单位持续运营，让垂直领域的深度内容拥有稳定生长的时间与空间。</p>
+        </div>
+        <span class="bar"></span>
+      </div>
+      <div class="cols-3">
+        <article class="topic">
+          <div class="cover">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'%3E%3Crect width='400' height='250' fill='%23e2f5f1'/%3E%3Cpath d='M0 190 Q80 150 160 186 T320 182 T400 186 L400 250 L0 250Z' fill='%230f7f74' opacity='.8'/%3E%3Ccircle cx='300' cy='70' r='38' fill='%23ffd9a0'/%3E%3Cg fill='%230d1b2a' opacity='.75'%3E%3Crect x='40' y='60' width='120' height='72' rx='6'/%3E%3Crect x='52' y='72' width='96' height='9' rx='4' fill='%2338e8c8'/%3E%3Crect x='52' y='90' width='70' height='8' rx='4' fill='%23f4f7fa' opacity='.7'/%3E%3Crect x='52' y='106' width='84' height='8' rx='4' fill='%23f4f7fa' opacity='.45'/%3E%3C/g%3E%3C/svg%3E" alt="「海岸线计划」专题封面插图：海岸与放映窗口" width="400" height="250">
+          </div>
+          <div class="body">
+            <span class="status">持续更新 · 第 4 季</span>
+            <h3>海岸线计划</h3>
+            <p>用一年时间环岛记录 12 座沿海城镇的生活切面，强调真实与在地。</p>
+            <ul>
+              <li>《潮汐之间》系列正片 6 集</li>
+              <li>口述史短片《他们与海》4 集</li>
+              <li>摄影随笔《退潮之后》图文集</li>
+            </ul>
+          </div>
+        </article>
+        <article class="topic">
+          <div class="cover">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'%3E%3Crect width='400' height='250' fill='%230d1b2a'/%3E%3Cg fill='none' stroke='%2338e8c8' stroke-width='3'%3E%3Ccircle cx='120' cy='125' r='52'/%3E%3Ccircle cx='120' cy='125' r='30' opacity='.6'/%3E%3Cpath d='M120 73 v-18 M120 177 v18 M68 125 h-18 M172 125 h18'/%3E%3C/g%3E%3Cg fill='%23ff6b57'%3E%3Crect x='230' y='80' width='120' height='10' rx='5'/%3E%3Crect x='230' y='110' width='90' height='10' rx='5' opacity='.8'/%3E%3Crect x='230' y='140' width='110' height='10' rx='5' opacity='.6'/%3E%3Crect x='230' y='170' width='70' height='10' rx='5' opacity='.4'/%3E%3C/g%3E%3C/svg%3E" alt="「新人影像实验室」专题封面插图：镜头光斑与数据条" width="400" height="250">
+          </div>
+          <div class="body">
+            <span class="status">报名中 · 12月18日截止</span>
+            <h3>新人影像实验室</h3>
+            <p>面向新锐创作者的作品孵化企划，提供设备、剪辑指导与官方首发资源。</p>
+            <ul>
+              <li>入围作品 8 部免费提供剪辑间</li>
+              <li>创作导师 1v1 剧本诊断 2 次</li>
+              <li>优秀作品进入首页精品池</li>
+            </ul>
+          </div>
+        </article>
+        <article class="topic">
+          <div class="cover">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'%3E%3Crect width='400' height='250' fill='%23f4f7fa'/%3E%3Cg fill='%230d1b2a'%3E%3Crect x='30' y='40' width='100' height='70' rx='8'/%3E%3Crect x='150' y='40' width='100' height='70' rx='8' opacity='.7'/%3E%3Crect x='270' y='40' width='100' height='70' rx='8' opacity='.45'/%3E%3C/g%3E%3Cg fill='%230f7f74'%3E%3Crect x='30' y='130' width='100' height='70' rx='8' opacity='.8'/%3E%3Crect x='150' y='130' width='100' height='70' rx='8' opacity='.55'/%3E%3C/g%3E%3Ccircle cx='330' cy='165' r='35' fill='%23ff6b57'/%3E%3C/svg%3E" alt="「幕后档案」专题封面插图：分镜网格与素材缩略块" width="400" height="250">
+          </div>
+          <div class="body">
+            <span class="status">每月更新 · 已上线 9 期</span>
+            <h3>幕后档案</h3>
+            <p>把镜头转向镜头之后，拆解拍摄流程、器材方案与团队协作方式。</p>
+            <ul>
+              <li>一支短片的 48 小时工作流</li>
+              <li>户外收音的 5 个实用技巧</li>
+              <li>小团队如何做调色统一</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 品牌故事 + 关键词解析 ===== -->
+  <section class="sec" id="story" style="background:#eef3f7;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Brand Story</span>
+          <h2>品牌故事与八海影院深度解析</h2>
+          <p>一家视频品牌官网的长期主义：从内容生产到社区运营，从技术标准到价值共识。</p>
+        </div>
+        <span class="bar"></span>
+      </div>
+      <div class="deep-wrap">
+        <div class="deep-card">
+          <h3><i></i>从一个放映窗口开始</h3>
+          <p>八海影院的起点并不宏大：一间不到三十平方米的剪辑室、两台二手显示器，以及一群愿意为一段镜头反复修改到凌晨的年轻人。最早的一批作品以海边小城为背景，用近乎固执的长镜头记录普通人的生活节奏。这些内容没有爆点设计，却因为真实而被反复观看、被社区记住。八海影院由此确立最初的品牌判断：影像的价值不在于信息密度，而在于它是否愿意停下来，认真看一个人。</p>
+          <p>随着内容积累，平台从个人创作转向企业级的内容生态运营，成立独立的选题、审片、技术支持与创作者服务团队。作为持续运营的专业视频品牌，八海影院逐步建立起从投稿、审核、技术质检到官方发布的标准流程，让每一部进入官网的精品内容都能获得稳定的曝光与清晰的版权归属。</p>
+          <h3><i></i>关键词解析：八海影院为什么强调“可信任的内容”</h3>
+          <p>对观众而言，选择一个视频平台的核心成本并不是流量费用，而是时间与注意力。八海影院在官方网站对外呈现的第一原则，是让内容可被预期：画面是否高清、音画是否同步、片源是否正版、更新是否稳定。围绕这四个维度，平台建立了三层质检机制——创作者自检、技术团队抽检、编辑终审。任何一部标有官方发布标识的作品，都需要通过分辨率、码率、响度与字幕规范的基础校验，这也是八海影院能够在垂直领域保持口碑的现实基础。</p>
+          <p>对创作者而言，“可信任”意味着另一套契约：分成规则公开、审核反馈具体、申诉通道畅通。八海影院把大量精力放在不显眼的地方，例如把退稿原因拆成可执行的修改建议，把数据后台的播放口径统一为同一套统计标准，把投稿流程做成可追溯的状态列表。这些工作不会直接带来播放量，却决定了创作者是否愿意长期停留，也决定了社区的内容生态是否健康。</p>
+          <h3><i></i>关键词解析：从“播放”到“陪伴”的社区逻辑</h3>
+          <p>视频平台的常见误区是把所有内容都做成一次性消费。八海影院选择另一条路径：以专题为单位组织内容，让观众可以顺着一个主题持续看下去。海岸线计划、幕后档案、新人影像实验室这三个长期企划，本质上都是陪伴型内容结构——它们有明确的更新节奏、可回看的目录，也有观众参与的空间。评论区不只是情绪出口，选题征集、拍摄地点投票、下一集嘉宾推荐，都在这里发生。八海影院的社区活跃度因此并非来自活动刺激，而是来自观众对“下一集会发生什么”的稳定期待。</p>
+          <p>这种结构也服务企业客户。品牌方在八海影院投放时，获得的不是孤立的曝光位，而是一套可延续的内容方案：专题冠名、幕后纪录、创作者共创与线下放映。平台把行业观察与商业需求放在同一张内容日历上协调，既保证品质，也保留创作者的表达空间，这正是“用户至上”与“匠心”在运营层面的具体落地。</p>
+          <h3><i></i>关键词解析：技术标准与正版承诺</h3>
+          <p>高清不是一句宣传语。八海影院在官网上公示了基础技术规范：正片不低于 1080P、重点企划提供 4K 版本、统一响度标准、字幕与音轨独立封装。对老片修复，平台采用逐帧去噪与色彩重建流程，并在页面中标注修复说明，让观众知道看到的版本从何而来。版权方面，八海影院坚持正版授权与创作者署名双轨并行，任何转载与合作都需经过书面确认，官方发布的内容均带有可查的授权编号。</p>
+          <p>这些看似“偏技术”的细节，恰恰构成了品牌影响力的一部分。一个视频品牌能否被称为行业领先，最终取决于它是否愿意在看不见的地方投入。八海影院把社会责任理解为具体的行动：开放新人扶持名额、为地方文化记录提供免费存档、把优质教育类内容长期免费开放。真实、温暖、有力量，不是文案里的形容词，而是官网每一个板块都能被验证的日常。</p>
+        </div>
+        <div class="deep-side">
+          <div class="deep-photo">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 360'%3E%3Crect width='480' height='360' fill='%23123b4a'/%3E%3Cg fill='%230d1b2a'%3E%3Crect x='0' y='250' width='480' height='110'/%3E%3C/g%3E%3Cg fill='%23f4f7fa'%3E%3Crect x='90' y='120' width='180' height='120' rx='10'/%3E%3C/g%3E%3Crect x='90' y='120' width='180' height='26' rx='10' fill='%23ff6b57'/%3E%3Ccircle cx='132' cy='178' r='20' fill='%230f7f74'/%3E%3Crect x='166' y='162' width='80' height='9' rx='4' fill='%230d1b2a' opacity='.6'/%3E%3Crect x='166' y='182' width='56' height='9' rx='4' fill='%230d1b2a' opacity='.35'/%3E%3Crect x='112' y='212' width='136' height='8' rx='4' fill='%230d1b2a' opacity='.2'/%3E%3Cg stroke='%2338e8c8' stroke-width='2.5' fill='none' opacity='.8'%3E%3Cpath d='M330 150 q40 -30 80 0'/%3E%3Cpath d='M312 186 q60 -42 120 0'/%3E%3C/g%3E%3Ccircle cx='386' cy='92' r='26' fill='%23ffd9a0' opacity='.9'/%3E%3C/svg%3E" alt="八海影院品牌故事配图：剪辑室放映窗口与海岸线条" width="480" height="360">
+          </div>
+          <div class="mini-note">
+            <h3>我们的三条长期承诺</h3>
+            <p>官网长期公示，接受社区监督。</p>
+            <ul>
+              <li>正版授权与创作者署名双轨并行</li>
+              <li>审核反馈 3 个工作日内给出具体建议</li>
+              <li>每月至少 2 部新人作品进入官方发布位</li>
+            </ul>
+          </div>
+          <div class="deep-card" style="padding:20px 22px;">
+            <h3 style="margin-top:0"><i></i>八海影院的内容哲学</h3>
+            <p style="margin-bottom:0">慢一点，但更准一点。我们相信影像的长期价值来自真实记录与专业打磨，也相信一个品牌的口碑是由无数个被认真对待的细节累积而成的。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 创作者 ===== -->
+  <section class="sec" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Creators</span>
+          <h2>八海影院创作者矩阵</h2>
+          <p>460 位签约创作者构成平台的多元表达，以下为本期重点推荐名录。</p>
+        </div>
+        <span class="bar"></span>
+      </div>
+      <div class="authors">
+        <article class="author">
+          <span class="ava" style="background:#0f7f74">林</span>
+          <div>
+            <h3>林岸影像 <button class="link-soft" type="button" data-author="林岸影像|纪实导演，擅长长镜头与自然光记录。八海影院海岸线计划主创，作品以克制、耐心著称，代表作《潮汐之间》《退潮之后》。">简介</button></h3>
+            <div class="field">纪实 / 城市探索</div>
+            <p>纪实导演，擅长长镜头与自然光记录。八海影院海岸线计划主创，作品以克制、耐心著称，习惯在同一地点连续拍摄数月，代表作《潮汐之间》《退潮之后》。</p>
+            <div class="nums"><span>作品 <b>86</b></span><span>粉丝 <b>24.1万</b></span></div>
+          </div>
+        </article>
+        <article class="author">
+          <span class="ava" style="background:#ff6b57">阿</span>
+          <div>
+            <h3>阿棠TANG <button class="link-soft" type="button" data-author="阿棠TANG|教程类创作者，专注短片工作流与剪辑节奏。八海影院幕后档案常驻作者，擅长把复杂流程拆成可执行清单，深受新人创作者欢迎。">简介</button></h3>
+            <div class="field">教程干货 / 创作幕后</div>
+            <p>教程类创作者，专注短片工作流与剪辑节奏。八海影院幕后档案常驻作者，擅长把复杂流程拆成可执行清单，讲解风格直接、不绕弯，深受新人创作者欢迎。</p>
+            <div class="nums"><span>作品 <b>132</b></span><span>粉丝 <b>18.6万</b></span></div>
+          </div>
+        </article>
+        <article class="author">
+          <span class="ava" style="background:#c9772b">盐</span>
+          <div>
+            <h3>盐井Slow <button class="link-soft" type="button" data-author="盐井Slow|治愈影像创作者，专注慢生活与海边日常。作品色彩柔和、节奏舒缓，坚持使用同期声与环境音，追求真实而温暖的观看体验。">简介</button></h3>
+            <div class="field">治愈影像 / 生活方式</div>
+            <p>治愈影像创作者，专注慢生活与海边日常。作品色彩柔和、节奏舒缓，坚持使用同期声与环境音，很少加背景音乐，追求真实而温暖的观看体验。</p>
+            <div class="nums"><span>作品 <b>64</b></span><span>粉丝 <b>15.2万</b></span></div>
+          </div>
+        </article>
+        <article class="author">
+          <span class="ava" style="background:#1a4f7a">海</span>
+          <div>
+            <h3>海风工作室 <button class="link-soft" type="button" data-author="海风工作室|小型团队，擅长沙龙式人物采访与城市观察。强调现场感与信息密度，常年为八海影院提供城市探索类企划内容。">简介</button></h3>
+            <div class="field">人物访谈 / 行业观察</div>
+            <p>小型团队，擅长沙龙式人物采访与城市观察。强调现场感与信息密度，采访前会做大量案头准备，常年为八海影院提供城市探索类企划内容，口碑稳定。</p>
+            <div class="nums"><span>作品 <b>97</b></span><span>粉丝 <b>11.8万</b></span></div>
+          </div>
+        </article>
+        <article class="author">
+          <span class="ava" style="background:#5b4b8a">南</span>
+          <div>
+            <h3>南屿纪录片组 <button class="link-soft" type="button" data-author="南屿纪录片组|专注在地文化与非遗记录，长期与地方文化馆合作。八海影院正版修复项目的重要合作方，作品具有文献价值与观赏性。">简介</button></h3>
+            <div class="field">在地文化 / 文化访谈</div>
+            <p>专注在地文化与非遗记录，长期与地方文化馆合作。重视档案意识，每一部片子都会保留完整的口述史素材，是八海影院正版修复项目的重要合作方。</p>
+            <div class="nums"><span>作品 <b>53</b></span><span>粉丝 <b>9.4万</b></span></div>
+          </div>
+        </article>
+        <article class="author">
+          <span class="ava" style="background:#2f7d4f">面</span>
+          <div>
+            <h3>面馆阿岚 <button class="link-soft" type="button" data-author="面馆阿岚|美食烹饪类创作者，本职是面馆店主。镜头贴近厨房真实状态，极少摆拍，作品连续两季入选八海影院精品内容池。">简介</button></h3>
+            <div class="field">美食烹饪 / 日常记录</div>
+            <p>美食烹饪类创作者，本职是面馆店主。镜头贴近厨房真实状态，很少摆拍，愿意花大量时间等待一锅汤的完成，作品连续两季入选八海影院精品内容池。</p>
+            <div class="nums"><span>作品 <b>78</b></span><span>粉丝 <b>13.5万</b></span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 口碑评价 ===== -->
+  <section class="sec" id="comments" style="background:#eef3f7;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Reviews</span>
+          <h2>用户口碑：八海影院的社区回声</h2>
+          <p>来自观众与创作者的真实评价，覆盖内容品质、播放体验与投稿服务。</p>
+        </div>
+        <span class="bar"></span>
+      </div>
+      <div class="rating-sum">
+        <div class="big">4.7<span> / 5</span></div>
+        <div class="rating-bars">
+          <div class="row"><span>内容品质</span><span class="track"><span class="fill" style="width:94%"></span></span><span>4.7</span></div>
+          <div class="row"><span>播放体验</span><span class="track"><span class="fill" style="width:96%"></span></span><span>4.8</span></div>
+          <div class="row"><span>投稿服务</span><span class="track"><span class="fill" style="width:90%"></span></span><span>4.5</span></div>
+        </div>
+      </div>
+      <div class="comments">
+        <div class="comment">
+          <div class="chead"><span class="avatar" style="background:#0f7f74">周</span><b>周舟在潮间带</b><small>2小时前</small></div>
+          <p>《潮汐之间》我是从第一集追到现在的。最打动我的是它不急着给结论，愿意把时间留给一个安静的镜头。这样的内容在八海影院能持续更新，很难得。</p>
+        </div>
+        <div class="comment">
+          <div class="chead"><span class="avatar" style="background:#ff6b57">小</span><b>小满剪辑室</b><small>昨天</small></div>
+          <p>作为新人创作者，投稿反馈比我预期具体得多，不是一句“不符合规范”，而是逐条指出收音和字幕的问题。对我帮助很大。</p>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="comment">
+          <div class="chead"><span class="avatar" style="background:#1a4f7a">老</span><b>老许的灯塔</b><small>3天前</small></div>
+          <p>高清确实不是噱头，4K 版本里海面的层次能看出来。老片修复那几部我也看了，能看到修复说明，这点让人放心。</p>
+        </div>
+        <div class="comment">
+          <div class="chead"><span class="avatar" style="background:#c9772b">海</span><b>海边的阿岚</b><small>4天前</small></div>
+          <p>希望专题页能加一个“按拍摄地筛选”的功能，海岸线计划我基本都看完了，想按城市找会方便些。</p>
+        </div>
+        <div class="comment">
+          <div class="chead"><span class="avatar" style="background:#5b4b8a">南</span><b>南屿的观众</b><small>5天前</small></div>
+          <p>在地文化那几集做得扎实，口述史素材没有过度煽情，采访对象的原话保留得很完整。这样的记录有文献意义。</p>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="comment">
+          <div class="chead"><span class="avatar" style="background:#2f7d4f">学</span><b>学拍片的小唐</b><small>一周前</small></div>
+          <p>幕后档案那期讲户外收音，我照着调了话放和防风棉，效果明显好了。希望多出一些器材之外的团队协作内容。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 企业动态 + 合作 ===== -->
+  <section class="sec" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">News</span>
+          <h2>企业动态与合作伙伴</h2>
+          <p>来自八海影院官方发布的最新资讯，以及长期共同建设内容生态的合作伙伴。</p>
+        </div>
+        <span class="bar"></span>
+      </div>
+      <div class="news-grid">
+        <div class="news-list">
+          <article class="news-item">
+            <time>12-18</time>
+            <div>
+              <h3>「八海·冬至影像季」征片截止时间调整</h3>
+              <p>应社区反馈，报名截止延长至 12 月 18 日 24:00，投稿入口与作品规范详见帮助中心。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time>12-12</time>
+            <div>
+              <h3>创作者后台上线「上传分镜预检」功能</h3>
+              <p>支持自动检测画幅比例、响度超限与字幕时序，减少反复退稿，官方发布流程更顺畅。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time>12-05</time>
+            <div>
+              <h3>海岸线计划第三季实现 4K 全片覆盖</h3>
+              <p>技术团队完成统一调色与音轨重制，六集正片全部提供 4K 版本，支持下载离线观看。</p>
+            </div>
+          </article>
+        </div>
+        <div class="partners">
+          <div class="partner"><span class="pm" style="background:#0f7f74">海</span>海屿地方文化馆</div>
+          <div class="partner"><span class="pm" style="background:#1a4f7a">影</span>光影设备联合工作室</div>
+          <div class="partner"><span class="pm" style="background:#c9772b">岸</span>岸线青年影像基金</div>
+          <div class="partner"><span class="pm" style="background:#5b4b8a">城</span>城市放映联盟</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="sec" id="faq" style="background:#eef3f7;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Help</span>
+          <h2>八海影院常见问题</h2>
+          <p>关于观看、投稿、版权与合作的官方说明，点击标题展开详情。</p>
+        </div>
+        <span class="bar"></span>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>八海影院是官方平台吗？内容是否正版？</summary>
+          <p>八海影院官方网站为品牌统一对外窗口，所有标注官方发布的内容均经授权与审核，页面展示授权编号。转载与合作均需书面确认，平台不接受未授权片源上传。</p>
+        </details>
+        <details>
+          <summary>如何向八海影院投稿？审核需要多久？</summary>
+          <p>可点击页头「投稿」按钮填写作品信息与素材链接。审核一般在 3 个工作日内完成，反馈会包含具体修改建议，便于创作者调整后再次提交。</p>
+        </details>
+        <details>
+          <summary>观看高清内容需要付费吗？</summary>
+          <p>大部分原创专题与教程内容免费高清观看。4K 版本下载与部分商业合作内容需登录后按页面说明获取权限，具体以内容页标注为准。</p>
+        </details>
+        <details>
+          <summary>新人影像实验室的报名条件是什么？</summary>
+          <p>面向首次在八海影院投稿、且作品数量不超过 3 部的创作者。报名需提交一支 3 至 15 分钟的原创短片与创作说明，入围者可获得剪辑间与导师支持。</p>
+        </details>
+        <details>
+          <summary>能否下载视频用于教学或线下放映？</summary>
+          <p>可下载内容默认仅限个人观看。教学与线下放映需通过联系页面提交申请，说明用途、场次与人数，八海影院会根据版权方授权情况答复。</p>
+        </details>
+        <details>
+          <summary>发现内容或评论有问题如何反馈？</summary>
+          <p>内容页提供举报入口，也可在联系页面提交具体链接与问题描述。平台承诺在 2 个工作日内响应，涉版权问题将优先处理。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA / 投稿 ===== -->
+  <section class="sec" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的作品，放进八海影院的精品内容池</h2>
+          <p>无论是一部完整短片、一段城市记录，还是一支幕后花絮，八海影院都愿意给你一个被认真观看的位置。官网投稿通道全年开放。</p>
+        </div>
+        <div class="cta-acts">
+          <button class="btn btn-light" id="openSubmit2" type="button">立即投稿</button>
+          <button class="btn btn-outline" id="openContact" type="button">联系合作</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark"><span></span></span>
+          <span class="logo-txt"><b>八海影院</b><small>BAHAI CINEMA</small></span>
+        </a>
+        <p>八海影院官方网站 · 深耕在线视频领域的专业内容平台，持续运营原创影像与创作者社区，为用户提供高清正版观影体验。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#videos">热门视频</a></li>
+          <li><a href="#topics">品牌企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#story">品牌故事</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#comments">用户口碑</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#story">企业简介</a></li>
+          <li><a href="#topics">合作方式</a></li>
+          <li><a href="#faq">版权说明</a></li>
+          <li><a href="#join">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>八海影院官方网站 | 版权所有 © 2026 八海影院 | 持续运营中</span>
+      <span>备案号：海ICP备20260118号-2 · 增值电信业务经营许可证 · 正版内容授权合作</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <h3 id="submitTitle">向八海影院投稿</h3>
+    <p class="msub">填写基本信息，内容团队将在 3 个工作日内反馈。</p>
+    <label for="sName">创作者昵称</label>
+    <input id="sName" type="text" placeholder="例如：林岸影像">
+    <label for="sTitle">作品标题</label>
+    <input id="sTitle" type="text" placeholder="例如：潮汐之间·第五集">
+    <label for="sType">内容类型</label>
+    <select id="sType">
+      <option>纪实 / 城市探索</option>
+      <option>教程干货 / 幕后</option>
+      <option>治愈影像 / 生活方式</option>
+      <option>在地文化 / 人物访谈</option>
+      <option>其他原创内容</option>
+    </select>
+    <label for="sLink">素材链接或提取方式</label>
+    <textarea id="sLink" rows="2" placeholder="请填写可访问的素材链接与提取码说明"></textarea>
+    <div class="macts">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" id="submitSend" type="button">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+    <h3 id="authorTitle">创作者</h3>
+    <p class="msub" id="authorDesc"></p>
+    <div class="macts">
+      <button class="btn btn-primary" type="button" data-close>关闭</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="contactModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+    <h3 id="contactTitle">联系八海影院</h3>
+    <p class="msub">商务合作、教学放映与版权事务请联系官方渠道。</p>
+    <p style="font-size:14px;color:#3f5668;margin:0 0 8px">合作邮箱：cooperation@example-bahai.cn</p>
+    <p style="font-size:14px;color:#3f5668;margin:0 0 8px">投稿咨询：creator@example-bahai.cn</p>
+    <p style="font-size:14px;color:#3f5668;margin:0 0 16px">工作时间：周一至周五 10:00–19:00（法定节假日除外）</p>
+    <div class="macts">
+      <button class="btn btn-ghost" type="button" id="copyMail" data-mail="cooperation@example-bahai.cn">复制合作邮箱</button>
+      <button class="btn btn-primary" type="button" data-close>关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2100);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mobileNav = document.getElementById('mobileNav');
+  if(navToggle && mobileNav){
+    navToggle.addEventListener('click', function(){
+      var open = mobileNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mobileNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mobileNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* ---------- search ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var videoList = document.getElementById('videoList');
+
+  function runSearch(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    if(!videoList) return;
+    var items = videoList.querySelectorAll('.vitem');
+    var hit = 0;
+    items.forEach(function(it){
+      var text = (it.getAttribute('data-search') || '') + it.textContent;
+      var ok = !kw || text.toLowerCase().indexOf(kw) !== -1;
+      it.classList.toggle('hidden-by-search', !ok);
+      if(ok) hit++;
+    });
+    if(!kw){
+      searchHint.classList.remove('show');
+      searchHint.textContent = '';
+      return;
+    }
+    searchHint.classList.add('show');
+    searchHint.textContent = hit > 0
+      ? '在八海影院找到 ' + hit + ' 条与「' + kw + '」相关的热门视频，已为你筛选。'
+      : '暂未找到与「' + kw + '」直接相关的视频，可尝试「纪实」「教程」「海岸线」等关键词。';
+  }
+  if(searchBtn && searchInput){
+    searchBtn.addEventListener('click', runSearch);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+    });
+    searchInput.addEventListener('input', function(){
+      if(!searchInput.value.trim()) runSearch();
+    });
+  }
+
+  /* ---------- like ---------- */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var on = btn.classList.toggle('on');
+      if(span){
+        var raw = span.textContent.replace(/,/g,'');
+        var isWan = raw.indexOf('万') !== -1;
+        var num = parseFloat(raw);
+        if(!isNaN(num)){
+          if(on){ num = num + 0.1; } else { num = Math.max(0, num - 0.1); }
+          span.textContent = isWan ? (num.toFixed(1) + '万') : String(Math.round(num));
+        }
+      }
+      btn.classList.toggle('liked', on);
+      toast(on ? '已点赞，感谢支持八海影院原创内容' : '已取消点赞');
+    });
+  });
+
+  /* ---------- favorite ---------- */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- share / copy ---------- */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      toast(okMsg);
+    }catch(err){
+      toast('复制未成功，请手动选择链接复制');
+    }
+  }
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('article');
+      var title = card ? (card.querySelector('h3') ? card.querySelector('h3').textContent : '八海影院') : '八海影院';
+      copyText('【八海影院】' + title + ' — 分享自八海影院官方网站', '链接已复制，可分享到微信、微博或 QQ');
+    });
+  });
+
+  /* ---------- comment ---------- */
+  document.querySelectorAll('[data-comment]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      toast('评论区已开放，欢迎在下方「用户口碑」留言');
+      var target = document.getElementById('comments');
+      if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  });
+
+  /* ---------- modals ---------- */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m) m.classList.add('open');
+  }
+  function closeAllModals(){
+    document.querySelectorAll('.modal-mask.open').forEach(function(m){ m.classList.remove('open'); });
+  }
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', closeAllModals);
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeAllModals();
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeAllModals();
+  });
+
+  ['openSubmit1','openSubmit2'].forEach(function(id){
+    var el = document.getElementById(id);
+    if(el) el.addEventListener('click', function(){ openModal('submitModal'); });
+  });
+  var contactBtn = document.getElementById('openContact');
+  if(contactBtn) contactBtn.addEventListener('click', function(){ openModal('contactModal'); });
+
+  var submitSend = document.getElementById('submitSend');
+  if(submitSend){
+    submitSend.addEventListener('click', function(){
+      var name = document.getElementById('sName');
+      var title = document.getElementById('sTitle');
+      if(!name.value.trim() || !title.value.trim()){
+        toast('请先填写创作者昵称与作品标题');
+        return;
+      }
+      closeAllModals();
+      toast('投稿已提交，八海影院会在 3 个工作日内反馈');
+      name.value = '';
+      title.value = '';
+      var link = document.getElementById('sLink');
+      if(link) link.value = '';
+    });
+  }
+
+  /* ---------- author modal ---------- */
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var parts = btn.getAttribute('data-author').split('|');
+      var t = document.getElementById('authorTitle');
+      var d = document.getElementById('authorDesc');
+      if(t) t.textContent = parts[0] || '创作者';
+      if(d) d.textContent = parts[1] || '';
+      openModal('authorModal');
+    });
+  });
+
+  /* ---------- copy mail ---------- */
+  var copyMail = document.getElementById('copyMail');
+  if(copyMail){
+    copyMail.addEventListener('click', function(){
+      copyText(copyMail.getAttribute('data-mail') || '', '合作邮箱已复制');
+    });
+  }
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 520){ toTop.classList.add('show'); }
+      else { toTop.classList.remove('show'); }
+    }, {passive:true});
+  }
+
+})();
+</script>
+</body>
+          </html>
